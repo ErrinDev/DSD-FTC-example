@@ -9,7 +9,6 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 
 @TeleOp(name = "Template_OpMode")
-@Disabled
 public class DSDCodeExample extends LinearOpMode {
 
   private DcMotor drive_left;
@@ -55,12 +54,12 @@ public class DSDCodeExample extends LinearOpMode {
   private void listControls() {
     telemetry.addLine("L stick - forward/back");
     telemetry.addLine("R stick - left/right");
-    telemetry.addLine("L bumper - collect");
-    telemetry.addLine("R bumper - feed pollen");
+    telemetry.addLine("R bumper - collect");
+    telemetry.addLine("L bumper - feed pollen");
     telemetry.addLine("R trigger - launcher power");
   }
 
-  private void shoot() {
+  private void collect() {
     if (gamepad1.right_bumper) {
       motor_collector.setPower(1);
     }
@@ -69,7 +68,7 @@ public class DSDCodeExample extends LinearOpMode {
     }
   }
 
-  private void collect() {
+  private void shoot() {
     if (gamepad1.left_bumper) {
       servo_pollenFeeder.setPower(1.0);
     } else {
