@@ -27,11 +27,11 @@ To build this opmode in OnBotJava, re-install the Bot Controller app onto the ro
 If using this from IntelliJ Idea, you can build and upload to the robot without leaving the app. 
 Using the gradle panel, as long as the robot is connected via ADB (having the rev hardware client open will maintain this connection, and you wont need to directly use ADB), you can use the tasks>install>installDebug build to build, upload and restart the robot. If you get errors installing for no apparent reason, try using UninstallDebug, the try again.
 
-!(build-options)[https://raw.githubusercontent.com/ErrinDev/DSS-FTC-example/refs/heads/main/photos/builds.png]
+<img width="1920" height="1200" alt="builds" src="https://github.com/user-attachments/assets/d7867e18-9e0e-411b-9399-423bea1ff46f" />
 
 If you just want to check the code builds, run tasks>build>build
 
-!(build-only)[https://raw.githubusercontent.com/ErrinDev/DSS-FTC-example/refs/heads/main/photos/build-only.png]
+<img width="1920" height="1200" alt="build-only" src="https://github.com/user-attachments/assets/079ed42a-c13a-46f7-98f6-966ecc226446" />
 
 If you get an error like this:
 ```bash
@@ -43,8 +43,8 @@ Execution failed for task ':TeamCode:installDebug'.
 ```
 Make sure the robot is connected with `adb devices`, or by checking the rev hardware client 
 
-!(adb command line)[https://raw.githubusercontent.com/ErrinDev/DSS-FTC-example/refs/heads/main/photos/adb.png]
+<img width="573" height="213" alt="adb" src="https://github.com/user-attachments/assets/179825ec-1518-4346-b71e-5cbb84e9f56b" />
 
-!(rev hardware client)[https://raw.githubusercontent.com/ErrinDev/DSS-FTC-example/refs/heads/main/photos/rev-hardware-client.png]
+<img width="1920" height="1199" alt="rev-hardware-client" src="https://github.com/user-attachments/assets/7bb8a85a-ee98-4218-bd49-14dd4901b50c" />
 
 Good luck!
