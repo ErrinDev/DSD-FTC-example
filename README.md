@@ -27,11 +27,11 @@ To build this opmode in OnBotJava, re-install the Bot Controller app onto the ro
 If using this from IntelliJ Idea, you can build and upload to the robot without leaving the app. 
 Using the gradle panel, as long as the robot is connected via ADB (having the rev hardware client open will maintain this connection, and you wont need to directly use ADB), you can use the tasks>install>installDebug build to build, upload and restart the robot. If you get errors installing for no apparent reason, try using UninstallDebug, the try again.
 
-![[Pasted image 20261202122755.png|1042]]
+!(build-options)[photos/builds.png]
 
 If you just want to check the code builds, run tasks>build>build
 
-![[Pasted image 20261202122915.png|1041]]
+!(build-only)[photos/build-only.png]
 
 If you get an error like this:
 ```bash
@@ -43,8 +43,8 @@ Execution failed for task ':TeamCode:installDebug'.
 ```
 Make sure the robot is connected with `adb devices`, or by checking the rev hardware client 
 
-![[Pasted image 20261202123153.png]]
+!(adb command line)[photos/adb.png]
 
-![[Pasted image 20261202123237.png|565]]
+!(rev hardware client)[photos/rev-hardware-client.png]
 
 Good luck!
