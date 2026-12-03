@@ -5,7 +5,7 @@ To build this opmode in OnBotJava, re-install the Bot Controller app onto the ro
 ## Control Map
 
 | Control                     | Function               |
-| --------------------------- | ---------------------- |
+|-----------------------------|------------------------|
 | Left Joystick Forwards/Back | Move bot Forwards/Back |
 | Right Joystick Right/Left   | Turn bot Right/Left    |
 | Right Bumper                | Collect Pollen         |
@@ -15,7 +15,7 @@ To build this opmode in OnBotJava, re-install the Bot Controller app onto the ro
 ## Hardware Map
 
 | Name Configured | Function           | Notes                 | Ticks/rev (inc gearbox) |
-| --------------- | ------------------ | --------------------- | ----------------------- |
+|-----------------|--------------------|-----------------------|-------------------------|
 | motor_left      | turn left wheels   |                       | 1120                    |
 | motor_right     | turn right wheels  |                       | 1120                    |
 | motor_launcher  | spin launcher      |                       | 28                      |
